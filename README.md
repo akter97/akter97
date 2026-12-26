@@ -25,7 +25,7 @@
 
 Software Engineer with **3+ years** of experience building scalable, maintainable web and enterprise applications. My main company is **Enrich Coder LLC**, and I also work with **Weblink Communications Ltd**.
 
-I have worked on **ERP, CMS, CRM, e-commerce, billing, accounting, HR & payroll, POS, and EMR** systems, with a focus on clean architecture, clean code, repository patterns, and well-designed **REST APIs**.
+I have worked on **ERP, CMS, CRM, e-commerce, billing, accounting, HR & payroll, and POS** systems, with a focus on clean architecture, clean code, repository patterns, and well-designed **REST APIs**.
 
 - 🔭 Currently working at **Enrich Coder LLC**
 - 🌱 Currently learning **ASP.NET Core, Angular & Flutter**
@@ -60,7 +60,7 @@ I have worked on **ERP, CMS, CRM, e-commerce, billing, accounting, HR & payroll,
 <tr><td><b><a href="https://al-aqsa.enrichcoder.com" style="text-decoration:none">Enrich Al-Aqsa POS Cloud</a></b></td><td>Store POS with WhatsApp, payment and courier integrations.<br><b>Tech:</b> ASP.NET Core, Angular, SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
 <tr><td><b><a href="https://hrmpayroll.enrichcoder.com" style="text-decoration:none">HR &amp; Payroll Cloud</a></b></td><td>HR, payroll and workforce management.<br><b>Tech:</b> ASP.NET Core, C#, Angular, SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
 <tr><td><b><a href="https://pos.enrichcoder.com" style="text-decoration:none">SalePro POS &amp; Inventory</a></b></td><td>POS and inventory with company onboarding.<br><b>Tech:</b> ASP.NET Core, Angular, SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
-<tr><td><b><a href="https://smart-emr.enrichcoder.com" style="text-decoration:none">Modern EMR</a></b></td><td>Outpatient EMR: scheduling, charting, orders, results, billing, MFA, role-based access.<br><b>Tech:</b> ASP.NET Core, Angular, PostgreSQL / SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
+
 <tr><td><b><a href="https://smart-pos.enrichcoder.com" style="text-decoration:none">SmartRetail POS</a></b></td><td>Retail point of sale.<br><b>Tech:</b> ASP.NET Core, Angular. <i>Contributing at Enrich Coder.</i></td></tr>
 <tr><td><b><a href="https://centralerp.enrichcoder.com" style="text-decoration:none">Central ERP / Cloud ERP</a></b></td><td>Weblink Communications Ltd enterprise ERP.<br><b>Tech:</b> ASP.NET Core, C#, Angular, SQL Server, MySQL.</td></tr>
 <tr><td><b>Tiger ERP</b></td><td>Software Arena Ltd — ERP implementation as Team Lead.<br><b>Tech:</b> Angular 7, ASP.NET Web API, C#, SQL Server.</td></tr>

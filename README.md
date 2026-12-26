@@ -53,23 +53,24 @@ I have worked on **ERP, CMS, CRM, e-commerce, billing, accounting, HR & payroll,
 ## 🚀 Projects
 
 <table width="100%">
-<thead><tr><th width="30%" align="left">Project</th><th width="70%" align="left">Description / Tech&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr></thead>
+<thead><tr><th width="30%" align="left">Project</th><th width="70%" align="left">Details — Live URL · Description · Tech</th></tr></thead>
 <tbody>
-<tr><td width="30%"><b>Ecommerce Cloud</b></td><td width="70%">Enrich Coder platform — contributing</td></tr>
-<tr><td><b>Cloud Portal</b></td><td>Enrich Coder platform — contributing</td></tr>
-<tr><td><b>Al-Aqsa POS</b></td><td>Enrich Coder POS platform — contributing</td></tr>
-<tr><td><b>HR &amp; Payroll Cloud</b></td><td>Enrich Coder platform — contributing</td></tr>
-<tr><td><b>SalePro</b></td><td>Enrich Coder platform — contributing</td></tr>
-<tr><td><b>Modern EMR</b></td><td>Enrich Coder platform — contributing</td></tr>
-<tr><td><b>SmartRetail POS</b></td><td>Enrich Coder POS platform — contributing</td></tr>
-<tr><td><b>Central ERP</b></td><td>Weblink Communications Ltd — enterprise ERP modules</td></tr>
-<tr><td><b>Tiger ERP</b></td><td>Software Arena Ltd — Angular 7 · ASP.NET Web API · HR/payroll</td></tr>
-<tr><td><b>ERP System</b></td><td>Portfolio project</td></tr>
-<tr><td><b>Association Management</b></td><td>Portfolio project</td></tr>
-<tr><td><b>Production Management</b></td><td>Portfolio project</td></tr>
-<tr><td><b>ISPRCT Billing</b></td><td>Portfolio project — billing system</td></tr>
-<tr><td><b>Sjl MowerDeck</b></td><td>Flutter remote controlling app</td></tr>
-<tr><td><b>Alex Mobile Mechanic</b></td><td>Flutter · Node.js · MySQL</td></tr>
+<tr><td width="30%"><b><a href="https://seller.enrichcoder.com">Enrich Ecommerce Cloud</a></b></td><td width="70%">https://seller.enrichcoder.com — Multi-marketplace (Amazon, eBay, Walmart, Shopify, TikTok Shop, Etsy) products, inventory, orders and fulfillment with AI automation.<br><b>Tech:</b> ASP.NET Core, C#, Angular, Node.js, SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
+<tr><td><b><a href="https://cloudvps.enrichcoder.com">Enrich Cloud Portal</a></b></td><td>https://cloudvps.enrichcoder.com — Cloud services customer portal.<br><b>Tech:</b> ASP.NET Core, Angular, Docker, Kubernetes. <i>Contributing at Enrich Coder.</i></td></tr>
+<tr><td><b><a href="https://al-aqsa.enrichcoder.com">Enrich Al-Aqsa POS Cloud</a></b></td><td>https://al-aqsa.enrichcoder.com — Store POS with WhatsApp, payment and courier integrations.<br><b>Tech:</b> ASP.NET Core, Angular, SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
+<tr><td><b><a href="https://hrmpayroll.enrichcoder.com">HR &amp; Payroll Cloud</a></b></td><td>https://hrmpayroll.enrichcoder.com — HR, payroll and workforce management.<br><b>Tech:</b> ASP.NET Core, C#, Angular, SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
+<tr><td><b><a href="https://pos.enrichcoder.com">SalePro POS &amp; Inventory</a></b></td><td>https://pos.enrichcoder.com — POS and inventory with company onboarding.<br><b>Tech:</b> ASP.NET Core, Angular, SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
+<tr><td><b><a href="https://smart-emr.enrichcoder.com">Modern EMR</a></b></td><td>https://smart-emr.enrichcoder.com — Outpatient EMR: scheduling, charting, orders, results, billing, MFA, role-based access.<br><b>Tech:</b> ASP.NET Core, Angular, PostgreSQL / SQL Server. <i>Contributing at Enrich Coder.</i></td></tr>
+<tr><td><b><a href="https://smart-pos.enrichcoder.com">SmartRetail POS</a></b></td><td>https://smart-pos.enrichcoder.com — Retail point of sale.<br><b>Tech:</b> ASP.NET Core, Angular. <i>Contributing at Enrich Coder.</i></td></tr>
+<tr><td><b><a href="https://centralerp.enrichcoder.com">Central ERP / Cloud ERP</a></b></td><td>https://centralerp.enrichcoder.com — Weblink Communications Ltd enterprise ERP.<br><b>Tech:</b> ASP.NET Core, C#, Angular, SQL Server, MySQL.</td></tr>
+<tr><td><b>Tiger ERP</b></td><td>Software Arena Ltd — ERP implementation as Team Lead.<br><b>Tech:</b> Angular 7, ASP.NET Web API, C#, SQL Server.</td></tr>
+<tr><td><b><a href="https://akter97.github.io/akter_hossain/">ERP System</a></b></td><td>https://akter97.github.io/akter_hossain/ — Complete ERP.<br><b>Tech:</b> ASP.NET Core, Angular.</td></tr>
+<tr><td><b>HR &amp; Payroll System</b></td><td>Attendance, payroll and HR modules.<br><b>Tech:</b> ASP.NET Core, Angular.</td></tr>
+<tr><td><b>Association Management</b></td><td>Association activities platform.<br><b>Tech:</b> ASP.NET, Angular.</td></tr>
+<tr><td><b>Production Management</b></td><td>Production tracking.<br><b>Tech:</b> ASP.NET Web API, Angular.</td></tr>
+<tr><td><b>ISPRCT Billing</b></td><td>ISP / service provider billing.<br><b>Tech:</b> ASP.NET MVC, .NET Core 8, SQL Server.</td></tr>
+<tr><td><b>Sjl MowerDeck</b></td><td>Remote control mobile app, 2-channel Bluetooth relay.<br><b>Tech:</b> Flutter, Dart.</td></tr>
+<tr><td><b>Alex Mobile Mechanic</b></td><td>Full-stack service platform.<br><b>Tech:</b> Flutter, Node.js, MySQL.</td></tr>
 </tbody>
 </table>
 

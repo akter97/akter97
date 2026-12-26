@@ -117,8 +117,10 @@ I have worked on **ERP, CMS, CRM, e-commerce, billing, accounting, HR & payroll,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=akter97&show_icons=true&theme=default" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akter97&layout=compact" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akter97&theme=default" alt="GitHub Profile Details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akter97&theme=default" alt="Top Languages by Repo" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akter97&theme=default" alt="Most Commit Language" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=akter97" alt="GitHub Streak" />
 

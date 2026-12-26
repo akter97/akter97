@@ -36,49 +36,58 @@ I have worked on **ERP, CMS, CRM, e-commerce, billing, accounting, HR & payroll,
 
 ## 💼 Professional Experience
 
-| Role / Company | Period | Highlights |
-| :--- | :---: | :--- |
-| **Software Engineer**<br>Enrich Coder LLC | Sep 2025 – Present | Contributing to ERP, CRM, e-commerce & cloud platforms · ASP.NET Core, C#, Angular, Node.js · SQL Server, PostgreSQL, MySQL · Docker, Kubernetes |
-| **Software Engineer**<br>Weblink Communications Ltd | Sep 2025 – Present | Central ERP · SjlMowerDeck (Flutter) · Alex Mobile Mechanic (Flutter, Node.js, MySQL) · Eternal Care · POS (Laravel, MySQL) · Enrich Coder website |
-| **Team Lead**<br>Software Arena Ltd | Sep 2024 – Aug 2025 | Tiger ERP (Angular 7, ASP.NET Web API) · HR/payroll, dental, AI & system integration |
-| **Junior Software Engineer**<br>Software Arena Ltd | Sep 2023 – Aug 2024 | ERP modules · REST APIs · SQL Server queries & stored procedures |
-| **Junior Software Engineer**<br>Subra Systems | Aug – Sep 2023 | ASP.NET Web Forms · .NET MAUI |
-| **Software Intern**<br>U S Software | Nov 2022 – Apr 2023 | Software development internship |
+<table width="100%">
+<thead><tr><th width="30%" align="left">Role / Company</th><th width="20%" align="center">Period</th><th width="50%" align="left">Highlights</th></tr></thead>
+<tbody>
+<tr><td width="30%"><b>Software Engineer</b><br>Enrich Coder LLC</td><td width="20%" align="center">Sep 2025 – Present</td><td width="50%">Contributing to ERP, CRM, e-commerce &amp; cloud platforms · ASP.NET Core, C#, Angular, Node.js · SQL Server, PostgreSQL, MySQL · Docker, Kubernetes</td></tr>
+<tr><td><b>Software Engineer</b><br>Weblink Communications Ltd</td><td align="center">Sep 2025 – Present</td><td>Central ERP · SjlMowerDeck (Flutter) · Alex Mobile Mechanic (Flutter, Node.js, MySQL) · Eternal Care · POS (Laravel, MySQL) · Enrich Coder website</td></tr>
+<tr><td><b>Team Lead</b><br>Software Arena Ltd</td><td align="center">Sep 2024 – Aug 2025</td><td>Tiger ERP (Angular 7, ASP.NET Web API) · HR/payroll, dental, AI &amp; system integration</td></tr>
+<tr><td><b>Junior Software Engineer</b><br>Software Arena Ltd</td><td align="center">Sep 2023 – Aug 2024</td><td>ERP modules · REST APIs · SQL Server queries &amp; stored procedures</td></tr>
+<tr><td><b>Junior Software Engineer</b><br>Subra Systems</td><td align="center">Aug – Sep 2023</td><td>ASP.NET Web Forms · .NET MAUI</td></tr>
+<tr><td><b>Software Intern</b><br>U S Software</td><td align="center">Nov 2022 – Apr 2023</td><td>Software development internship</td></tr>
+</tbody>
+</table>
 
 ---
 
 ## 🚀 Projects
 
-| Project | Description / Tech |
-| :--- | :--- |
-| **Ecommerce Cloud** | Enrich Coder — contributing |
-| **Cloud Portal** | Enrich Coder — contributing |
-| **Al-Aqsa POS** | Enrich Coder POS — contributing |
-| **HR & Payroll Cloud** | Enrich Coder — contributing |
-| **SalePro** | Enrich Coder — contributing |
-| **Modern EMR** | Enrich Coder — contributing |
-| **SmartRetail POS** | Enrich Coder POS — contributing |
-| **Central ERP** | Weblink — enterprise ERP |
-| **Tiger ERP** | Angular 7 · ASP.NET Web API · HR/payroll |
-| **ERP System** | Portfolio project |
-| **Association Management** | Portfolio project |
-| **Production Management** | Portfolio project |
-| **ISPRCT Billing** | Portfolio — billing system |
-| **Sjl MowerDeck** | Flutter remote control app |
-| **Alex Mobile Mechanic** | Flutter · Node.js · MySQL |
+<table width="100%">
+<thead><tr><th width="30%" align="left">Project</th><th width="70%" align="left">Description / Tech&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr></thead>
+<tbody>
+<tr><td width="30%"><b>Ecommerce Cloud</b></td><td width="70%">Enrich Coder platform — contributing</td></tr>
+<tr><td><b>Cloud Portal</b></td><td>Enrich Coder platform — contributing</td></tr>
+<tr><td><b>Al-Aqsa POS</b></td><td>Enrich Coder POS platform — contributing</td></tr>
+<tr><td><b>HR &amp; Payroll Cloud</b></td><td>Enrich Coder platform — contributing</td></tr>
+<tr><td><b>SalePro</b></td><td>Enrich Coder platform — contributing</td></tr>
+<tr><td><b>Modern EMR</b></td><td>Enrich Coder platform — contributing</td></tr>
+<tr><td><b>SmartRetail POS</b></td><td>Enrich Coder POS platform — contributing</td></tr>
+<tr><td><b>Central ERP</b></td><td>Weblink Communications Ltd — enterprise ERP modules</td></tr>
+<tr><td><b>Tiger ERP</b></td><td>Software Arena Ltd — Angular 7 · ASP.NET Web API · HR/payroll</td></tr>
+<tr><td><b>ERP System</b></td><td>Portfolio project</td></tr>
+<tr><td><b>Association Management</b></td><td>Portfolio project</td></tr>
+<tr><td><b>Production Management</b></td><td>Portfolio project</td></tr>
+<tr><td><b>ISPRCT Billing</b></td><td>Portfolio project — billing system</td></tr>
+<tr><td><b>Sjl MowerDeck</b></td><td>Flutter remote controlling app</td></tr>
+<tr><td><b>Alex Mobile Mechanic</b></td><td>Flutter · Node.js · MySQL</td></tr>
+</tbody>
+</table>
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-| :--- | :--- |
-| **Backend** | ASP.NET Core · C# · .NET · Node.js · PHP Laravel · Python |
-| **Frontend** | Angular · TypeScript · JavaScript · HTML5 · CSS3 · Next.js |
-| **Mobile** | React Native · Flutter · .NET MAUI |
-| **Database** | SQL Server · PostgreSQL · MySQL · Firebase · Redis |
-| **Cloud / DevOps** | Docker · Kubernetes · AWS · Azure · Git · CI/CD |
-| **AI** | TensorFlow · Machine Learning · Deep Learning |
+<table width="100%">
+<thead><tr><th width="25%" align="left">Category</th><th width="75%" align="left">Technologies</th></tr></thead>
+<tbody>
+<tr><td width="25%"><b>Backend</b></td><td width="75%">ASP.NET Core · C# · .NET · Node.js · PHP Laravel · Python</td></tr>
+<tr><td><b>Frontend</b></td><td>Angular · TypeScript · JavaScript · HTML5 · CSS3 · Next.js</td></tr>
+<tr><td><b>Mobile</b></td><td>React Native · Flutter · .NET MAUI</td></tr>
+<tr><td><b>Database</b></td><td>SQL Server · PostgreSQL · MySQL · Firebase · Redis</td></tr>
+<tr><td><b>Cloud / DevOps</b></td><td>Docker · Kubernetes · AWS · Azure · Git · CI/CD</td></tr>
+<tr><td><b>AI</b></td><td>TensorFlow · Machine Learning · Deep Learning</td></tr>
+</tbody>
+</table>
 
 <div align="center">
 
@@ -90,11 +99,14 @@ I have worked on **ERP, CMS, CRM, e-commerce, billing, accounting, HR & payroll,
 
 ## 🎓 Education & Certification
 
-| Qualification | Institution | Period |
-| :--- | :--- | :---: |
-| B.Sc. CSE (running) | Sonargaon University | Since 2024 |
-| Diploma, Computer Engineering | Jhenaidah Polytechnic Institute | 2017–2022 |
-| ASP.NET with Angular | IsDB-BISEW | Certification |
+<table width="100%">
+<thead><tr><th width="35%" align="left">Qualification</th><th width="40%" align="left">Institution&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th width="25%" align="center">Period</th></tr></thead>
+<tbody>
+<tr><td width="35%">B.Sc. in Computer Science &amp; Engineering (running)</td><td width="40%">Sonargaon University</td><td width="25%" align="center">Since 2024</td></tr>
+<tr><td>Diploma in Computer Engineering</td><td>Jhenaidah Polytechnic Institute</td><td align="center">2017–2022</td></tr>
+<tr><td>Certification — ASP.NET with Angular</td><td>IsDB-BISEW</td><td align="center">Certification</td></tr>
+</tbody>
+</table>
 
 ---
 
